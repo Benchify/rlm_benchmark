@@ -6,4 +6,11 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "harbor>=0.1.43",
+    "nest-asyncio>=1.6.0",
+    "openai>=2.17.0",
+    "python-dotenv>=1.2.1",
+    "rlms",
 ]
+
+[tool.uv.sources]
+rlms = { git = "https://github.com/alexzhang13/rlm.git" }
